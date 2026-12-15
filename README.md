@@ -2,6 +2,12 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
+1) First Create the Project using create-next-app@latest projectname
+2) Then Install Dependencies as
+npm install @reduxjs/toolkit react-redux
+npm install firebase react-bootstrap bootstrap
+npm install lucide-react
+3) Run your code using npm run dev
 
 First, run the development server:
 
